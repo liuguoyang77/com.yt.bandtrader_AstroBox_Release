@@ -23,167 +23,167 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmb9p": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmb10": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmb10nfc": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmb10p": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmb11": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmb11nfc": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmws3": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmws4": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmws4xring": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmws441": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmws5": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmrw5": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmrw5xring": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     },
     "xmrw6": {
-      "version": "2.4.5",
-      "versionCode": 42,
+      "version": "2.4.6",
+      "versionCode": 43,
       "file_name": "packages/universal.rpk",
       "updatelogs": [
         {
-          "version": "2.4.5",
-          "content": "《杠杆模拟盘》V2.4.5 更新：\n1. 重做应用图标（满幅出血、切圆友好），包内 logo 同步替换\n2. 重做资源封面：深色底 + 大字标题 + 两张真实界面截图\n3. 本地模拟玩法不变，离线单机"
+          "version": "2.4.6",
+          "content": "《杠杆模拟盘》V2.4.6 更新：\n1. 修复跳过加群提示后永久不再弹出激活窗的问题：跳过不再写入激活标记，下次冷启动仍会提示\n2. 错码提示文案统一为「激活码不正确」"
         }
       ]
     }
